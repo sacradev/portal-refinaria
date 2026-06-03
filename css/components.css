@@ -1,0 +1,127 @@
+/* ==========================================================================
+   1. CAMPOS DE FORMULÁRIO (INPUTS & TEXTAREA)
+   ========================================================================== */
+
+/* Container que envelopa o Label e o Input */
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem; /* Espaçamento confortável entre um campo e outro */
+}
+
+.campo-grupo label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--cor-branca);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Estilização universal para inputs de texto e a área de texto */
+
+.campo-grupo input[type="text"],
+.campo-grupo input[type="email"],
+.campo-grupo input[type="password"],
+.campo-grupo textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background-color: #262626;      /* Fundo grafite escuro para contrastar com o bloco */
+    border: 1px solid #404040;      /* Borda sutil para dar contorno */
+    border-radius: 4px;
+    color: var(--cor-branca);
+    font-family: inherit;           /* Herda a fonte definida no base.css */
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/*Estilização das bordas dos inputs, para as cores padrão do projeto*/
+
+.campo-grupo input:focus,
+.campo-grupo textarea:focus {
+    outline: none; /* Remove borda padrão input */
+    border-color: var(--cor-marca-principal); /* Acende a borda no amarelo de segurança */
+    box-shadow: 0 0 5px rgba(252, 163, 17, 0.3); /* Um leve brilho dourado ao redor do campo */
+}
+
+.campo-grupo textarea {
+    resize: none; /* Impede o usuário de puxar para qualquer lado e quebrar o layout de duas colunas */
+    min-height: 120px;
+}
+
+/* ==========================================================================
+   2. SELEÇÕES EM GRUPO (RADIOS & CHECKBOXES)
+   ========================================================================== */
+
+fieldset {
+    border: 1px solid #333333; /*Alteração da borda dos fields*/
+    padding: 1.5rem; /*alivio interno dos componentes para a borda do field*/
+    margin-bottom: 2rem; /*O componente alvo empurra para baixo o seguinte em 2rem, gerando padrão na distância sem compromenter o espaçamento interno*/
+    border-radius: 6px; 
+}
+
+fieldset legend {
+    padding: 0 0.5rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--cor-marca-principal); /* Títulos dos blocos em destaque amarelo */
+    text-transform: uppercase;
+}
+
+/* Alinha as opções de rádio e checkbox lado a lado horizontalmente */
+/*Relação entre conjuntos (seletor + label)*/
+.opcoes-grupo {
+    display: flex;
+    flex-wrap: wrap; /* Se a tela for pequena, eles quebram linha suavemente */
+    gap: 1.5rem; /*espaça os componentes igualmente entre si*/
+    margin-top: 0.5rem;
+}
+
+/*Relação interna (seletor e label)*/
+
+.opcao-selecao {
+    display: flex; 
+    align-items: center; /*alinhamento dos itens*/
+    gap: 0.5rem;
+    cursor: pointer; /*modificação do cursor para indicar área selecionável*/
+    font-size: 1rem;
+    color: var(--cor-branca);
+}
+
+/*Aumenta área de ação dos cliques, afim de garantir acessibilidade*/
+
+.opcao-selecao input {
+    accent-color: var(--cor-marca-principal); /* Força o navegador a pintar a bolinha/check de amarelo */
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   3. BOTÃO DE ENVIO 
+   ========================================================================== */
+
+.btn-enviar {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--cor-marca-principal); /* Botão nasce no Amarelo Ouro */
+    border: none;
+    border-radius: 4px;
+    color: var(--cor-principal-escura);          /* Texto em preto para dar contraste máximo de leitura */
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+/* Efeito de passar o mouse no botão */
+.btn-enviar:hover {
+    background-color: var(--cor-marca-hover); /* Escurece o amarelo sutilmente */
+}
+
+/* Efeito de clique (o botão afunda de leve, dando feedback físico) */
+.btn-enviar:active {
+    transform: scale(0.98);
+}

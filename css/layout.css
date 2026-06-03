@@ -20,6 +20,55 @@ header .menu ul li a {           /* padronização dos links */
     transition: color 0.3s ease; /* Efeito suave quando o usuário passar o mouse */
 }
 
-header .menu ul li a:hover {
-    color: var(--cor-marca-vermelho); /* mudança de cor do link para vermelho */
+header .menu ul li a:hover, header .menu ul li a:focus-visible {
+    outline: none;
+    color: var(--cor-marca-hover); /* mudança de cor do link para vermelho */
+}
+
+
+/* footer: Divide o rodapé em duas colunas: Contato na esquerda, Formulário na direita */
+
+.rodape-conteudo-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    background-color: var(--cor-principal-escura); /* Fundo preto carbono unificando a base */
+    color: var(--cor-branca);                      /* Garante leitura dos textos sobre o fundo escuro */
+}
+
+/* Bloco da Esquerda: Dados da Empresa (Antigo Footer) */
+.bloco-contato {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Centraliza o texto verticalmente na metade dele */
+    padding: 4rem 10% 4rem 5%; /* Dá mais respiro interno na lateral */
+    border-right: 2px dashed var(--cor-marca-principal); /* Linha tracejada em amarelo de segurança separando as colunas */
+}
+
+.contato-info h3 {
+    font-size: 1.8rem;
+    color: var(--cor-marca-principal); /* Nome da refinaria brilha no amarelo ouro */
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.contato-info p {
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.contato-info strong {
+    color: var(--cor-marca-principal); /* Destaca os títulos dos campos (Telefone, E-mail) */
+}
+
+.contato-info .direitos {
+    margin-top: 3rem;
+    font-size: 0.8rem;
+    color: #888888; /* Cinza sutil para a nota de copyright */
+}
+
+/* Bloco da Direita: Estrutura do Formulário de Fornecedores */
+.bloco-formulario {
+    padding: 4rem 5% 4rem 10%;
+    background-color: #1a1a1a; /* Um preto ligeiramente mais claro para dar profundidade ao form */
 }
