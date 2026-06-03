@@ -46,3 +46,7 @@ body {
     color: var(--cor-texto-escuro);
     line-height: 1.6; /* Espaçamento confortável entre linhas de leitura */
 }
+
+html {
+    scroll-behavior: smooth; /* Faz a rolagem dos links do menu deslizar suavemente */
+}

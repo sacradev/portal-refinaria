@@ -2,21 +2,22 @@
 <html lang="pt-BR">
 
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Refinaria Sacramento</title>
 
-    <meta name="description" content="">
+    <meta name="description"
+        content="Portal oficial de Cadastro de Fornecedores e informações operacionais da Refinaria PE. Segurança, tecnologia e governança industrial.">
+    <meta name="keywords"
+        content="Refinaria, Pernambuco, Cadastro de Fornecedores, Segurança Industrial, Complexo Portuário">
+    <meta name="author" content="Victor Sacramento">
 
-    <meta property="og:title" content="" />
-    <meta property="og:description" content="" />
-    <meta property="og:image" content="" />
-    <meta property="og:url" content="" />
-    <meta property="og:type" content="website" />
+    <title>Portal Refinaria Sacramento | Cadastro de Fornecedores</title>
 
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/layout.css">
     <link rel="stylesheet" href="css/components.css">
+
 </head>
 
 <body>
@@ -39,97 +40,173 @@
         <section class="secao-galeria">
             <div class="mosaico-grid">
                 <figure>
-                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600" alt="Torres de destilação da refinaria contra o céu limpo">
+                    <img src="./images/refinaria-1.jpg"
+                        alt="Torres de destilação da refinaria contra o céu limpo">
                 </figure>
                 <figure>
-                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Tubulações industriais complexas interconectadas">
+                    <img src="./images/refinaria-2.jpg"
+                        alt="Tubulações industriais complexas interconectadas">
                 </figure>
                 <figure>
-                    <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600" alt="Tanques gigantescos de armazenamento de combustível">
+                    <img src="./images/refinaria-3.jpg"
+                        alt="Tanques gigantescos de armazenamento de combustível">
                 </figure>
             </div>
         </section>
+
+        <!-- 2. SEÇÃO HISTÓRIA (Layout de 2 Colunas: Foto na Esquerda / Texto na Direita) -->
+
+        <section id="historia" class="secao-conteudo historia">
+            <div class="container-grid">
+                <figure class="foto-impacto">
+                    <!-- Foto icônica do Soldador gerando faíscas e contraste -->
+                    <img src="./images/welder-1.jpg"
+                        alt="Profissional realizando soldagem de alta precisão em ambiente industrial">
+                </figure>
+                <article class="texto-bloco">
+                    <h2>Nossa História</h2>
+                    <p>Fundada com o objetivo de impulsionar a soberania energética e o desenvolvimento industrial da
+                        região, a Refinaria Sacramento consolida-se como um marco da engenharia pesada nacional. Desde o
+                        início de nossas operações, transformamos recursos brutos em energia que move frotas, indústrias
+                        e lares.</p>
+                    <p>Ao longo das décadas, expandimos nossa capacidade de refino por meio de investimentos maciços em
+                        tecnologia de ponta e automação de processos, estabelecendo novos recordes de eficiência
+                        operacional na América Latina.</p>
+                    <p>Mais do que processar derivados, nosso compromisso histórico é criar um ecossistema
+                        socioeconômico forte, gerando empregos qualificados, fomentando a cadeia de fornecedores locais
+                        e investindo ativamente no futuro técnico da comunidade.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. SEGUNDO MOSAICO (3 Fotos Intermediárias - Logística e Produto) -->
+        <section class="secao-galeria">
+            <div class="mosaico-grid">
+                <figure>
+                    <img src="./images/truck-1.jpg"
+                        alt="Caminhão tanque realizando o carregamento seguro na base de distribuição">
+                </figure>
+                <figure>
+                    <img src="./images/lab-1.jpg"
+                        alt="Técnico de laboratório analisando a pureza dos combustíveis refinados">
+                </figure>
+                <figure>
+                    <img src="./images/offshore-1.jpg"
+                        alt="Braços mecânicos automatizados operando no pátio de expedição">
+                </figure>
+            </div>
+        </section>
+
+        <!-- 4. SEÇÃO SEGURANÇA (Layout Invertido: Texto na Esquerda / Foto na Direita) -->
+        <section id="seguranca" class="secao-conteudo seguranca">
+            <div class="container-grid container-invertido">
+                <figure class="foto-impacto">
+                    <!-- Foto icônica de Engenharia/EPI focado em Governança de Risco -->
+                    <img src="./images/safety-1.jpg"
+                        alt="Engenheiro utilizando capacete e óculos de proteção inspecionando a planta industrial" />
+                </figure>
+                <article class="texto-bloco">
+                    <h2>Política de Segurança</h2>
+                    <p>Em nossa cultura operacional, a segurança não é apenas uma métrica prioritária, ela é o valor
+                        fundamental que dita toda e qualquer ação técnica. Operamos sob os mais rígidos padrões
+                        internacionais de conformidade para garantir a integridade absoluta de nossa planta de refino.
+                    </p>
+                    <p>Nossos colaboradores passam por treinamentos exaustivos e contínuos de prevenção, mitigação de
+                        riscos e resposta a emergências. Cada setor é blindado com sistemas de monitoramento
+                        automatizado que atuam preventivamente em tempo real.</p>
+                    <p>Trabalhamos obstinadamente rumo à meta de Acidente Zero. Compreendemos que o refino eficiente só
+                        é legítimo quando assegura a proteção ao meio ambiente, a governança rígida de processos e,
+                        fundamentalmente, o retorno seguro de cada profissional para casa.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+           5. CONTATO E CADASTRO 
+           ========================================================================== -->
+        <div class="rodape-conteudo-wrapper">
+            <!-- Classe que unifica contato e cadastro em uma caixa, para realizar grid -->
+
+            <!-- BLOCO DA ESQUERDA: Informações de Contato Corporativo (Antigo Footer) -->
+            <footer id="contatos" class="bloco-contato">
+                <div class="contato-info">
+                    <h3>Refinaria Sacramento S.A.</h3>
+                    <p><strong>Endereço:</strong> Av. Industrial do Complexo Portuário, S/N - Recife, PE</p>
+                    <p><strong>Telefone:</strong> (81) 3456-7890</p>
+                    <p><strong>E-mail:</strong> corporativo@refinariasacramento.com.br</p>
+                    <p class="direitos">© 2026 Refinaria Sacramento. Todos os direitos reservados. Projeto Acadêmico
+                        SENAI.</p>
+                </div>
+            </footer>
+
+            <!-- BLOCO DA DIREITA: Formulário Completo de Cadastro -->
+            <section id="formulario" class="secao-cadastro bloco-formulario">
+                <form action="#" method="POST">
+
+                    <!-- Bloco de Identificação Jurídica -->
+                    <fieldset>
+                        <legend>Identificação da Empresa</legend>
+                        <div class="campo-grupo">
+                            <label for="razao_social">Razão Social:</label>
+                            <input type="text" id="razao_social" name="razao_social"
+                                placeholder="Digite a Razão Social da empresa" required>
+                        </div>
+                        <div class="campo-grupo">
+                            <label for="cnpj">CNPJ:</label>
+                            <input type="text" id="cnpj" name="cnpj" placeholder="00.000.000/0001-00" required>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Porte da Empresa</legend>
+                        <div class="opcoes-grupo">
+                            <label class="opcao-selecao">
+                                <input type="radio" name="porte" value="micro"> Micro
+                            </label>
+                            <label class="opcao-selecao">
+                                <input type="radio" name="porte" value="pequena"> Pequena
+                            </label>
+                            <label class="opcao-selecao">
+                                <input type="radio" name="porte" value="media"> Média
+                            </label>
+                            <label class="opcao-selecao">
+                                <input type="radio" name="porte" value="grande"> Grande
+                            </label>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Área de Atuação para Fornecimento</legend>
+                        <div class="opcoes-grupo">
+                            <label class="opcao-selecao">
+                                <input type="checkbox" name="atuacao" value="equipamentos"> Equipamentos
+                            </label>
+                            <label class="opcao-selecao">
+                                <input type="checkbox" name="atuacao" value="logistica"> Logística
+                            </label>
+                            <label class="opcao-selecao">
+                                <input type="checkbox" name="atuacao" value="alimentacao"> Alimentação
+                            </label>
+                            <label class="opcao-selecao">
+                                <input type="checkbox" name="atuacao" value="limpeza"> Limpeza
+                            </label>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Apresentação Corporativa</legend>
+                        <div class="campo-grupo">
+                            <label for="apresentacao">Breve apresentação da empresa e catálogo de serviços:</label>
+                            <textarea id="apresentacao" name="apresentacao" rows="5"
+                                placeholder="Descreva os principais serviços, certificações e histórico de fornecimento da sua empresa..."
+                                required></textarea>
+                        </div>
+                    </fieldset>
+                    <button type="submit" class="btn-enviar">Cadastrar Fornecedor</button>
+                </form>
+            </section>
+
     </main>
 
-    <section>
-        <div class="mosaico-principal">
-            <figure>
-                <img src="" alt="">
-            </figure>
-            <figure>
-                <img src="" alt="">
-            </figure>
-            <figure>
-                <img src="" alt="">
-            </figure>
-            <figure>
-                <img src="" alt="">
-            </figure>
-            <figure>
-                <img src="" alt="">
-            </figure>
-            <figure>
-                <img src="" alt="">
-            </figure>
-            <figure>
-                <img src="" alt="">
-            </figure>
-        </div>
-    </section>
 
-    <section class="historia">
-        <article>
-            <p></p>
-            <p></p>
-            <p></p>
-        </article>
-    </section>
-
-    <section class="seguranca">
-        <article>
-            <p></p>
-            <p></p>
-            <p></p>
-        </article>
-    </section>
-
-    <section class="cadastro">
-        <form action="#">
-            <fieldset>
-                <legend>Dados Cadastrais</legend>
-                <div class="razao-social"><label for="razao-social">Razão Social</label>
-                    <input type="text" name="razao-social" id="razao-social">
-                </div>
-                <div class="cnpj"><label for="cnpj">CNPJ</label>
-                    <input type="text" name="cnpj" id="cnpj">
-                </div>
-            </fieldset>
-            <fieldset>
-                <legend>Porte da Empresa</legend>
-                <input type="radio" name="porte" id="micro"><label for="micro">Micro</label>
-                <input type="radio" name="porte" id="pequena"><label for="pequena">Pequena</label>
-                <input type="radio" name="porte" id="media"><label for="media">Média</label>
-                <input type="radio" name="porte" id="grande"><label for="grande">Grande</label>
-            </fieldset>
-            <fieldset>
-                <legend>Área de Atuação</legend>
-                <input type="checkbox" name="area-atuacao" id="equipamentos"><label
-                    for="equipamentos">Equipamentos</label>
-                <input type="checkbox" name="area-atuacao" id="logistica"><label for="logistica">Logística</label>
-                <input type="checkbox" name="area-atuacao" id="alimentaçao"><label for="alimentaçao">Alimentação</label>
-                <input type="checkbox" name="area-atuacao" id="limpeza"><label for="limpeza">Limpeza</label>
-            </fieldset>
-            <fieldset>
-                <legend>Observações</legend>
-                <textarea name="" id=""></textarea><br>
-
-            </fieldset><button type="submit">Enviar</button>
-            <button type="reset">Cancelar</button>
-        </form>
-    </section>
-    <footer>
-
-    </footer>
 </body>
 
 </html>

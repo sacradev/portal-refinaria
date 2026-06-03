@@ -1,15 +1,94 @@
-/* ==========================================================================
-   1. CAMPOS DE FORMULÁRIO (INPUTS & TEXTAREA)
-   ========================================================================== */
+/*Este arquivo cuidando estritamente do design dos inputs, botões, bordas e efeitos visuais.   */
 
-/* Container que envelopa o Label e o Input */
-.campo-grupo {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 1.5rem; /* Espaçamento confortável entre um campo e outro */
+/* ==========================================================================
+   1. MICROESTILOS DE IMAGENS & TEXTOS (INTERNOS DO LAYOUT)
+   ========================================================================== */
+.mosaico-grid figure {
+    overflow: hidden;    /* A "moldura": impede a imagem de vazar no zoom */
+    border-radius: 4px;  
 }
 
-.campo-grupo label {
+.mosaico-grid figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /*garantindo que se adapte quando tiver o efeito de zoom */
+    transition: transform 0.4s ease; 
+}
+
+.mosaico-grid figure:hover img {
+    transform: scale(1.10); /* O efeito de zoom em 10% */
+}
+
+.foto-impacto {
+    overflow: hidden; /*impede o vazamento*/
+    border-left: 6px solid var(--cor-marca-principal); /* Faixa amarela na esquerda */
+}
+
+.container-invertido .foto-impacto {
+    border-left: none;
+    border-right: 6px solid var(--cor-marca-principal); /* Inverte faixa amarela para a direita */
+}
+
+.foto-impacto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.texto-bloco h2 {
+    font-size: 2rem;
+    color: var(--cor-principal-escura);
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.texto-bloco h2::after { /*cria faixa amarela abaixo do texto*/
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: var(--cor-marca-principal); 
+    margin-top: 0.5rem;
+}
+
+.texto-bloco p {
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+.contato-info h3 {
+    font-size: 1.8rem;
+    color: var(--cor-marca-principal); 
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+}
+
+.contato-info p {
+    margin-bottom: 1rem;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.contato-info strong {
+    color: var(--cor-marca-principal); 
+}
+
+.contato-info .direitos {
+    margin-top: 3rem;
+    font-size: 0.8rem;
+    color: #888888; 
+}
+
+/* ==========================================================================
+   2. CAMPOS DE FORMULÁRIO (INPUTS & TEXTAREA)
+   ========================================================================== */
+.campo-grupo {
+    display: flex;
+    flex-direction: column; /*direciona o formulário*/
+    margin-bottom: 1.5rem; 
+}
+
+.campo-grupo label { /*padroniza os labels dos inputs*/
     font-size: 0.9rem;
     font-weight: 600;
     margin-bottom: 0.5rem;
@@ -18,96 +97,84 @@
     letter-spacing: 0.5px;
 }
 
-/* Estilização universal para inputs de texto e a área de texto */
-
 .campo-grupo input[type="text"],
 .campo-grupo input[type="email"],
 .campo-grupo input[type="password"],
-.campo-grupo textarea {
+.campo-grupo textarea { /*padrozina os inputs e caixa de texto*/
     width: 100%;
     padding: 0.8rem 1rem;
-    background-color: #262626;      /* Fundo grafite escuro para contrastar com o bloco */
-    border: 1px solid #404040;      /* Borda sutil para dar contorno */
+    background-color: #262626;      
+    border: 1px solid #404040;      
     border-radius: 4px;
     color: var(--cor-branca);
-    font-family: inherit;           /* Herda a fonte definida no base.css */
+    font-family: inherit;           
     font-size: 1rem;
     transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-/*Estilização das bordas dos inputs, para as cores padrão do projeto*/
-
 .campo-grupo input:focus,
-.campo-grupo textarea:focus {
-    outline: none; /* Remove borda padrão input */
-    border-color: var(--cor-marca-principal); /* Acende a borda no amarelo de segurança */
-    box-shadow: 0 0 5px rgba(252, 163, 17, 0.3); /* Um leve brilho dourado ao redor do campo */
+.campo-grupo textarea:focus { /*aplica borda amarela nas caixas*/
+    outline: none; 
+    border-color: var(--cor-marca-principal); 
+    box-shadow: 0 0 5px rgba(252, 163, 17, 0.3); 
 }
 
 .campo-grupo textarea {
-    resize: none; /* Impede o usuário de puxar para qualquer lado e quebrar o layout de duas colunas */
+    resize: none; /* Trava caixa area texto */
     min-height: 120px;
 }
 
 /* ==========================================================================
-   2. SELEÇÕES EM GRUPO (RADIOS & CHECKBOXES)
+   3. SELEÇÕES EM GRUPO (RADIOS & CHECKBOXES)
    ========================================================================== */
-
-fieldset {
-    border: 1px solid #333333; /*Alteração da borda dos fields*/
-    padding: 1.5rem; /*alivio interno dos componentes para a borda do field*/
-    margin-bottom: 2rem; /*O componente alvo empurra para baixo o seguinte em 2rem, gerando padrão na distância sem compromenter o espaçamento interno*/
+fieldset { /*padronização de bordas e espaçamento em cada field*/
+    border: 1px solid #333333; 
+    padding: 1.5rem; 
+    margin-bottom: 2rem; 
     border-radius: 6px; 
 }
 
-fieldset legend {
+fieldset legend { /*padronização de legendas*/
     padding: 0 0.5rem;
     font-size: 0.95rem;
     font-weight: 700;
-    color: var(--cor-marca-principal); /* Títulos dos blocos em destaque amarelo */
+    color: var(--cor-marca-principal); 
     text-transform: uppercase;
 }
 
-/* Alinha as opções de rádio e checkbox lado a lado horizontalmente */
-/*Relação entre conjuntos (seletor + label)*/
-.opcoes-grupo {
+.opcoes-grupo { /*criação da relação entre conjunto de seletor e sua label, gerando interação entre grupos*/
     display: flex;
-    flex-wrap: wrap; /* Se a tela for pequena, eles quebram linha suavemente */
-    gap: 1.5rem; /*espaça os componentes igualmente entre si*/
+    flex-wrap: wrap; /*permissão de quebra de texto em caso de tela grande ou pequena*/
+    gap: 1.5rem; /*espaçamento entre grupos*/
     margin-top: 0.5rem;
 }
 
-/*Relação interna (seletor e label)*/
-
-.opcao-selecao {
+.opcao-selecao { /*criação de releção inteira, entre seletor e sua label*/
     display: flex; 
-    align-items: center; /*alinhamento dos itens*/
+    align-items: center; 
     gap: 0.5rem;
-    cursor: pointer; /*modificação do cursor para indicar área selecionável*/
+    cursor: pointer; 
     font-size: 1rem;
     color: var(--cor-branca);
 }
 
-/*Aumenta área de ação dos cliques, afim de garantir acessibilidade*/
-
-.opcao-selecao input {
-    accent-color: var(--cor-marca-principal); /* Força o navegador a pintar a bolinha/check de amarelo */
+.opcao-selecao input { /*aumento da área de seleção, trazendo alguma responsividade. além de colorir os seletores com as cores do projeto*/
+    accent-color: var(--cor-marca-principal); 
     width: 18px;
     height: 18px;
     cursor: pointer;
 }
 
 /* ==========================================================================
-   3. BOTÃO DE ENVIO 
+   4. BOTÃO DE ENVIO 
    ========================================================================== */
-
 .btn-enviar {
     width: 100%;
     padding: 1rem;
-    background-color: var(--cor-marca-principal); /* Botão nasce no Amarelo Ouro */
+    background-color: var(--cor-marca-principal); 
     border: none;
     border-radius: 4px;
-    color: var(--cor-principal-escura);          /* Texto em preto para dar contraste máximo de leitura */
+    color: var(--cor-principal-escura);          
     font-size: 1.1rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -116,12 +183,10 @@ fieldset legend {
     transition: background-color 0.3s ease, transform 0.1s ease;
 }
 
-/* Efeito de passar o mouse no botão */
 .btn-enviar:hover {
-    background-color: var(--cor-marca-hover); /* Escurece o amarelo sutilmente */
+    background-color: var(--cor-marca-hover); 
 }
 
-/* Efeito de clique (o botão afunda de leve, dando feedback físico) */
 .btn-enviar:active {
-    transform: scale(0.98);
+    transform: scale(0.98); /*cria sensação de click no botão, melhorando experiência.*/
 }
