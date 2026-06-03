@@ -1,0 +1,25 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;         /* Alinha o logo e o menu no centro vertical */
+    padding: 1rem 2rem;          /* Espaçamento interno para o cabeçalho*/
+    background-color: var(--cor-principal-escura);
+    color: var(--cor-branca);
+}
+
+header .menu ul {
+    display: flex;               /* Ativa o flex também na lista para os links ficarem em linha */
+    gap: 1.5rem;                 /* Cria um espaçamento padrão entre um link e outro */
+}
+
+header .menu ul li a {           /* padronização dos links */
+    color: var(--cor-branca);
+    text-transform: uppercase;   /* Deixa o menu em caixa alta */
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: color 0.3s ease; /* Efeito suave quando o usuário passar o mouse */
+}
+
+header .menu ul li a:hover {
+    color: var(--cor-marca-vermelho); /* mudança de cor do link para vermelho */
+}

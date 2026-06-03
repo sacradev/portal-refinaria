@@ -1,0 +1,48 @@
+/* ==========================================================================
+   1. DESIGN TOKENS (VARIÁVEIS GLOBAIS - PALETA SEGURANÇA & SPORT)
+   ========================================================================== */
+:root {
+    /* Cores Escuras (O Preto Carbono) */
+    --cor-principal-escura: #121212;   /* Um preto mais profundo e moderno para header/footer */
+    --cor-texto-escuro: #212121;       /* Cinza escuro industrial para os textos */
+    --cor-fundo-claro: #fca31110;      /* Um toque sutil de fundo quase imperceptível */
+
+    /* Cores de Destaque (O Ouro de Segurança / Vermelho Sport) */
+    --cor-marca-principal: #fca311;    /* Amarelo Ouro/Âmbar (Força, Segurança e Alerta) */
+    --cor-marca-secundaria: #cc0000;   /* Vermelho Sport para detalhes pontuais de perigo/alerta */
+    --cor-marca-hover: #e59200;        /* Tom mais escuro do amarelo para o efeito de mouse */
+
+    /* Auxiliares de Estrutura */
+    --cor-borda: #dbdbdb;              
+    --cor-branca: #ffffff;             
+}
+/* ==========================================================================
+   2. RESET UNIVERSAL & ACESSIBILIDADE
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Impede que bordas e preenchimentos quebrem o tamanho das caixas */
+}
+
+/* ==========================================================================
+   3. RESETS GLOBAIS DE TAGS 
+   ========================================================================== */
+ul, ol {
+    list-style: none; /* Remove globalmente as bolinhas pretas das listas */
+}
+
+a {
+    text-decoration: none; /* Remove globalmente o sublinhado padrão dos links */
+    color: inherit;        /* Faz o link herdar a cor do elemento onde ele está inserido */
+}
+
+/* ==========================================================================
+   4. ESTILOS BASE DO SISTEMA
+   ========================================================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Tipografia limpa e técnica */
+    background-color: var(--cor-branca);
+    color: var(--cor-texto-escuro);
+    line-height: 1.6; /* Espaçamento confortável entre linhas de leitura */
+}
