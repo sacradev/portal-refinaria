@@ -1,0 +1,6 @@
+# Cache do VS Code e configurações locais de workspace
+.vscode/
+
+# Arquivos de sistema do Windows que o WSL pode carregar ao acessar partições /mnt/
+Thumbs.db
+Desktop.ini
